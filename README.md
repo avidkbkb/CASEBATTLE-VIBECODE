@@ -1,5 +1,6 @@
-# CASEBATTLE-VIBECODE
-Чистый вайбкоддинг
+
+[casebattle.html](https://github.com/user-attachments/files/35805685/casebattle.html)
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
